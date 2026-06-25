@@ -1,0 +1,17 @@
+nav{
+float: right;
+
+}
+li{
+    display: inline;
+}
+p::after{
+    content:"one";
+    color: red;
+
+}
+
+a:hover{
+    cursor: pointer;
+    color:red;
+}

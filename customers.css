@@ -1,0 +1,10 @@
+body{
+    background-color:purple;
+}
+table{
+    background-color: white;
+    opacity:0.5;/*transparency*/
+}
+.delivered{
+    color:lightgreen;
+}

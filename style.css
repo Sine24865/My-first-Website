@@ -1,0 +1,171 @@
+/* General Styles */
+
+/* Header Styles */
+header{
+    background-image:url("images/hero.jpg");
+    color:#2f0d66;
+    padding:10px;
+    font-family:Georgia,serif;
+    background-size:cover;
+
+}
+
+h1{
+    font-size:4em;
+    padding-left: 220px;
+}
+
+/* Navigation Styles */
+nav ul li{
+    padding:5px;
+    /*background-color:#2f0d66;*/
+    display:inline;
+    list-style-type: none;
+    margin-right: 20px;
+}
+
+nav{
+background-color:#2f0d66;
+margin-top:auto;
+
+
+}
+
+
+a:link{
+    color:#424B54;
+    padding-left:20px;
+    padding-right:20px;
+    background-color:#444;
+
+}
+
+a:visited{
+    color:#94C595;
+}
+
+a:hover{
+    color:#AFC97E;
+}
+
+a:active{
+    color:#AFC97E;
+
+}
+/* Aside Styles */
+
+aside{
+    float:right;
+    padding:200px;
+
+}
+aside img{
+    width:150px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+aside h3{
+    border-bottom: 1px black solid;
+    background-color:#AFC97E;
+    font-size:0.9em;
+    padding:5px;
+}
+
+main p{
+    font-size:0.80em;
+    padding:5px;
+
+}
+
+
+main{
+    padding-left: 20px;
+    padding-right:20px;
+    display:block;
+    overflow:auto;
+}
+
+footer{
+    font-size: 0.70em;
+    padding:10px;
+    /*background-color: rgb(172,152,100);*/
+    color:black;
+    display:block;
+
+}
+
+body{
+    color:#373737;
+    font-family:Verdana, Arial , sans-serif;
+    background-color: #dbc4f9;
+}
+
+ /* table th:nth-child(2){
+    width:100%;
+}  */
+
+td:nth-child(2){
+     width:100%;
+}
+
+
+th:nth-child(2){
+    width:100%;
+    clear:left;
+}
+
+ table-caption{
+    font-size:3em;
+    color:#2f0d66;
+    padding:5px;
+    /*clear:left;*/
+    text-align: center;
+
+}
+
+th{
+    font-size:1.5em;
+    color:#2f0d66;
+    background-color: #F7E0CF;
+    clear:left;
+}
+
+.purple{
+     color:#2f0d66;
+}
+
+tr:nth-child(even){
+    background-color: #F7E0CF;
+    clear:left;
+    
+}
+
+.table{
+     background-color: #F7E0CF;
+     clear:left;
+
+}
+
+.resizeimage img{
+    width:100px;
+    height:100px;
+    display:flex;
+}
+/*.TT{
+    margin-bottom:300px;
+}
+*/
+#wrapper{
+    
+    margin:auto;
+}
+
+
+/* Main Styles */
+
+/* Footer Styles */
+
+/* Table Styles */
+
+/* Class Selectors */

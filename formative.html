@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formative.css">
+</head>
+<body>
+    <footer>Welcome to the 24x7 Fitness Club : Courts Reservations Page!!</footer>
+
+    <form id="membership">
+        <fieldset>
+            <legend>Member Demographics</legend>
+
+            <label for="name" id="name">Name</label>
+            <input type="text" ><br>
+
+            <p id="membership">Are you a member?</p>
+
+            <input type="radio">Member
+            <input type="radio">Non-member <br><br>
+             
+            <label for="email" id="email">Email</label>
+            <input type="email">
+
+        </fieldset>
+        
+        <label for="faculty">Faculty</label>
+
+        <select id="faculty">
+            <option value="badminton">Badminton</option>
+
+        </select>
+
+        <p>Select a reservation date and time:</p>
+
+        <input type="date">
+        <input type="time" name="timeSet" id="time"> <br><br>
+
+        <input type="checkbox">I agree to the club's reservation policy <br><br>
+
+        <button onclick="mySubmit()">Submit</button>
+
+        <p id="output"></p>
+
+
+    </form>
+
+    <script src="formative.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,34 @@
+.email{
+    color:grey;
+
+}
+/*input{
+    width:200px;
+} */
+
+.password{
+    color:gray;
+}
+
+.forgot{
+    color:red;
+    display:inline;
+     justify-content: space-between;
+     margin-left: 30px;
+      margin-right:3%;
+
+}
+.remember{
+    gap:50px;
+    justify-content: space-between;
+    margin-right: 0%; 
+    font-size:5px;
+}
+
+.signIn{
+    color: white;
+    background-color: blue;
+    border-radius: 6px;
+    width:170px;
+    text-align: center;
+}

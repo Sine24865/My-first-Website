@@ -1,0 +1,19 @@
+.grid-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:10px;
+    /*column-gap: 80px;
+    row-gap: 60px;*/
+    justify-items:center;
+    align-items: center;
+    border: 2px solid red;
+}
+
+.grid-container div{
+    width:100px;
+    height:100px;
+    color:white;
+    background-color: blue;
+    /*gap:10px;*/
+     border: 2px solid red;
+}

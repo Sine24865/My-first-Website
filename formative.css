@@ -1,0 +1,18 @@
+
+
+footer{
+    color:white;
+    background-color:red;
+    justify-content: space-between;
+    text-align: center;
+    width:92%;
+    height:30px;
+    
+}
+
+form{
+    text-align: center;
+    border: dotted red;
+    background-color: cyan;
+
+}

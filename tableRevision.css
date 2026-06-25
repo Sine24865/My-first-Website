@@ -1,0 +1,10 @@
+th{
+    border:solid black 1px;
+}
+
+td{
+    border: solid purple 1px;
+}
+table{
+    border-collapse: collapse;
+}

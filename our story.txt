@@ -1,0 +1,23 @@
+<h2>Our Story</h2>
+        <p>
+            <b>Sweet Haven Bakery & Patisserie</b> is a boutique bakery and confectionery business specializing in artisanal cakes, 
+			pastries, and desserts. Founded in 2015 by <b>Imelda Boon</b>, a self-taught baker with a passion for creating 
+			edible art, the company has become a beloved staple in Centurion.
+			Known for its innovative flavors, stunning designs, and commitment to using locally sourced, high-quality ingredients,
+			Sweet Haven has carved out a niche as a premium destination for celebrations, corporate events, and everyday indulgences.
+        </p>
+		<h2>Owner's Story</h2>
+		<p>
+			<b>Imelda Boon</b> discovered her love for baking while raising her two children. What started as a hobby quickly 
+			turned into a passion, and after years of perfecting her craft, she decided to turn her dream into reality. 
+			Despite facing challenges as a female entrepreneur in a competitive industry, <b>Imelda's</b> determination and 
+			creativity have made <b>Sweet Haven</b> a thriving business. She is not only a skilled baker but also a mentor to 
+			young women in her community, offering internships and training programs at her bakery.
+		</p>
+		<h2>Future Goals</h2>
+		<p>
+			<b>Imelda Boon</b> plans to expand <b>Sweet Haven</b> by opening a café adjacent to the bakery, where customers can enjoy her creations in a cozy, 
+			welcoming atmosphere. She also aims to launch a line of baking mixes and recipe books to inspire home bakers across South Africa.<br>
+			<b>Sweet Haven Bakery & Patisserie</b> is more than just a business—it's a celebration of love, creativity, and community, one 
+			delicious bite at a time.
+		</p>

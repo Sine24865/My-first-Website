@@ -1,0 +1,75 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WEB FONT */
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER CENTERING */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #444;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+/* PSEUDO CLASS */
+nav ul li a:hover {
+    background: white;
+    color: #444;
+}
+
+/* ATTRIBUTE SELECTOR */
+a[href^="mailto"] {
+    color: green;
+}
+
+a[href^="tel"] {
+    color: blue;
+}
+
+aside{
+	float:right;
+	width:30%
+	background-color:#ddd;
+	padding:10px;
+	list-style:none;
+}
